@@ -52,9 +52,12 @@ def analyze_predictions(filepath, eps=1e-3):
 
 def main():
     parser = argparse.ArgumentParser(description="Generate 3-way Comparative Benchmark Table")
-    parser.add_argument("--baseline-pred", default="data/val_predictions_baseline.json",
+    default_baseline = "data/val_predictions_text_only.json" if os.path.exists("data/val_predictions_text_only.json") else "data/val_predictions_baseline.json"
+    default_phoneme = "data/val_predictions.json" if os.path.exists("data/val_predictions.json") else "data/val_predictions_phoneme.json"
+
+    parser.add_argument("--baseline-pred", default=default_baseline,
                         help="Predictions file for Model A (Text-Only Baseline)")
-    parser.add_argument("--phoneme-pred", default="data/val_predictions_phoneme.json",
+    parser.add_argument("--phoneme-pred", default=default_phoneme,
                         help="Predictions file for Model B (Phoneme-Assisted)")
     parser.add_argument("--eps", type=float, default=1e-3, help="SemScore tolerance threshold for preservation")
     args = parser.parse_args()

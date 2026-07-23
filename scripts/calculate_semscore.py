@@ -7,18 +7,23 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification
 import torch
 from bert_score import score as bert_score
 
-# Download NLTK POS tagger resources
-import nltk
-nltk.download('averaged_perceptron_tagger', quiet=True)
-nltk.download('averaged_perceptron_tagger_eng', quiet=True)
-nltk.download('cmudict', quiet=True)
+g2p_engine = None
 
-from g2p_en import G2p
-g2p_engine = G2p()
+def get_g2p_engine():
+    global g2p_engine
+    if g2p_engine is None:
+        import nltk
+        nltk.download('averaged_perceptron_tagger', quiet=True)
+        nltk.download('averaged_perceptron_tagger_eng', quiet=True)
+        nltk.download('cmudict', quiet=True)
+        from g2p_en import G2p
+        g2p_engine = G2p()
+    return g2p_engine
 
 def calculate_phon_sim(pred_text, ref_text):
-    pred_phon = [p for p in g2p_engine(pred_text) if p.strip()]
-    ref_phon = [p for p in g2p_engine(ref_text) if p.strip()]
+    g2p = get_g2p_engine()
+    pred_phon = [p for p in g2p(pred_text) if p.strip()]
+    ref_phon = [p for p in g2p(ref_text) if p.strip()]
     if not ref_phon:
         return 0.0 if not pred_phon else 1.0
     dist = editdistance.eval(pred_phon, ref_phon)
