@@ -1,0 +1,24 @@
+# Environment and Credentials
+.env
+.env.*
+*.env
+*.session
+*.session-journal
+
+# Virtual Environment & Caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+
+# Models, Weights & Archives
+models/
+qlora_output/
+*.zip
+
+# Local Logs & Data Caches
+telegram_messages.json
+scratch/pod_id.txt
+scratch/id_ed25519*
+scratch/runpod_id_ed25519*

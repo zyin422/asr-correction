@@ -1,0 +1,27 @@
+Annotation Guidelines
+
+Why are we doing this?
+
+In speech recognition research, a transcript can contain word-level errors while still preserving the intended meaning. Conversely, a transcript can look very similar to the original sentence but change a critical piece of information and therefore change the meaning.
+
+The goal of this annotation is to evaluate semantic similarity (similarity in meaning), not exact word matching. For this task, please compare only the "norm_trans" field (the reference transcript of the audio) and the "hypothesis_norm" field (the ASR-generated transcript). Ignore all other columns and scores. Your task is to evaluate how well the meaning of the "hypothesis_norm" matches the meaning of the "norm_trans" and assign the appropriate label according to the guidelines below.
+
+There is no strict rule that determines whether an example should receive Option 1, 2, 3, or 4. Instead, use your judgment as a human reader and focus on whether the meaning conveyed by the hypothesis matches('hypothesis_norm') the meaning conveyed by the reference transcript('norm_trans'). When making a decision, imagine that the reference transcript is the intended message and the hypothesis is what a listener would receive from the ASR system. Ask yourself: "How much of the intended meaning is preserved?"
+
+The labels should therefore be viewed as a spectrum:
+
+ Option 1: Meaning is completely preserved, and the hypothesis is very close to the reference at the word level. Most words and phrases are the same, with only minor differences such as formatting, punctuation, capitalization, or small transcription variations.
+
+ Option 2: Meaning is completely preserved, but the wording differs noticeably from the reference. The hypothesis may use synonyms, paraphrases, or alternative phrasing while still conveying the same message.
+
+ Option 3: Some of the intended meaning is preserved, but important information is missing, altered, or ambiguous.
+
+ Option 4: The meaning is substantially different, incorrect, or unrelated to the reference.
+
+Do not focus on counting word errors. Focus on understanding the message communicated by each sentence. If you encounter ambiguous cases, make the decision that best reflects your interpretation of the overall meaning rather than applying a rigid rule.
+
+
+
+---------------------------------------------
+
+

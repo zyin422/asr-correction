@@ -1,0 +1,79 @@
+ Loading LLM Tokenizer...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Configuring 4-bit NF4 Quantization...
+Loading Base Model in 4-bit on CUDA...
+Loading weights: 100% 291/291 [01:11<00:00,  5.82it/s]/usr/local/lib/python3.12/dist-packages/bitsandbytes/backends/cuda/ops.py:213: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+Loading QLoRA adapter from qlora_output...
+Reading val.jsonl...
+Loaded 100 validation samples.
+
+Running Fast Post-Correction Evaluation (WER-only)...
+================================================================================
+  0%|          | 0/100 [00:00<?, ?it/s][transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+/usr/local/lib/python3.12/dist-packages/bitsandbytes/backends/cuda/ops.py:468: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+100%|██████████| 100/100 [04:36<00:00,  2.76s/it]
+✅ Saved validation text predictions to: val_predictions.json
+
+================================================================================
+Fast Evaluation Summary (100 Samples):
+  Average WER Before Correction:  0.3656
+  Average WER After Correction:   1.1597
+  WER Relative Reduction:        -217.16%
+================================================================================
+
+Worst 10 Predictions (Sorted by WER After):
+--------------------------------------------------------------------------------
+Index: 60 | WER: Before: 1.6667 -> After: 9.6667
+  ASR Input:    it is it is so the door
+  Model Output: is the dessert you want is in the kitchen and open the fridge and get it out and put it on a plate and then bring it over here and
+  G. Truth:     answer the door
+--------------------------------------------------------------------------------
+Index: 95 | WER: Before: 1.0000 -> After: 9.3333
+  ASR Input:    
+  Model Output: he had to call on buttons again and implore his assistance in getting the chain back into its place and securing it with the padlock he took the
+  G. Truth:     send this text
+--------------------------------------------------------------------------------
+Index: 93 | WER: Before: 1.0000 -> After: 9.0000
+  ASR Input:    you
+  Model Output: he had to call on buttons again and implore his assistance in getting out of the woodlot he had to call upon buttons again and entreat his
+  G. Truth:     send this text
+--------------------------------------------------------------------------------
+Index: 59 | WER: Before: 0.3333 -> After: 3.3333
+  ASR Input:    is the door
+  Model Output: the dessert i like is cake and ice cream cliiik
+  G. Truth:     answer the door
+--------------------------------------------------------------------------------
+Index: 86 | WER: Before: 1.7500 -> After: 3.2500
+  ASR Input:    read on but do not look at this
+  Model Output: read on without looking at it in the book it is open before me
+  G. Truth:     refills on my aricept
+--------------------------------------------------------------------------------
+Index: 88 | WER: Before: 2.2500 -> After: 3.0000
+  ASR Input:    we may not look at the ethics as such
+  Model Output: dim the hallway light to itate the sentence in question mark cliiik
+  G. Truth:     refills on my aricept
+--------------------------------------------------------------------------------
+Index: 71 | WER: Before: 1.5000 -> After: 2.7500
+  ASR Input:    yeah but i am fully  backhand
+  Model Output: yellowstone national park compliantive not a fan of coheed and cambriaніцип
+  G. Truth:     skip forward on  seconds
+--------------------------------------------------------------------------------
+Index: 85 | WER: Before: 2.2500 -> After: 2.5000
+  ASR Input:    we may not have a definite answer to this
+  Model Output: map to john f kennedy airporting the question mark cliiik
+  G. Truth:     refills on my aricept
+--------------------------------------------------------------------------------
+Index: 90 | WER: Before: 1.0000 -> After: 2.5000
+  ASR Input:    prevent prevent
+  Model Output: define conclude define conclude cliiik
+  G. Truth:     ribbon ribbon
+--------------------------------------------------------------------------------
+Index: 91 | WER: Before: 1.0000 -> After: 2.5000
+  ASR Input:    proven proven
+  Model Output: define conclude define conclude cliiik
+  G. Truth:     ribbon ribbon
+--------------------------------------------------------------------------------
+

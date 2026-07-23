@@ -1,0 +1,48 @@
+Also let me know whether the Google sheet is accessible for you or not?
+If you have any doubts feel free to ask..
+Thanks for sharing the annotation sheet, I'm able to access it
+The instructions are clear, I'll update you when I'm done/if I have any questions
+
+It's getting late for me, I'm going to do a portion and finish the rest tomorrow
+
+Hi Bornali, I'm halfway done with annotations; I was wondering if you have any pre-annotated samples that I can take a look at to see how lenient/strict I should be. I have marked samples where I'm seeing some ambiguity between  two possible options and may change my annotations for them after consulting some examples
+I'm also marking hypotheses that differ significantly from the reference transcript to examine further
+
+for example the following
+
+this was from rows 218-221
+Great...I have samples but if I will provide you become biased towards that. Don't need to be very strict or lenient. It is like whether you can reffer the reference from the hypothesis with context.Ignore the surface level similarity. There is no perfect options for any pair. We wanted to check the divergence among the annotators.  Me and Xiuwen already did the annotation, we actually wanted to see the ambiguity..where our perception differs..
+
+Zixuan Yin
+I'm also marking hypotheses that differ significantly from the reference transcript to examine further
+Yes...we have such kind of transcripts
+I'm almost done with annotating; one thing I'm noticing is that the reference transcript doesn't always have a clear and coherent meaning, making it difficult to judge how well the meaning carries over in the hypothesis
+
+Alright, I'm done with annotating, please let me know if there are any problems. I will take a closer look at the data tomorrow; if there is more work to be done please let me know. Thanks
+Zixuan Yin
+I'm almost done with annotating; one thing I'm noticing is that the reference transcript doesn't alw...
+Yes that's true..so if human has no clear answer how machine  interpret this ambiguities...there may be some signals..you can explore in this direction
+Zixuan Yin
+Alright, I'm done with annotating, please let me know if there are any problems. I will take a close...
+Thank you so much. It's fine
+You can read some recent papers in this direction
+
+Hi @zyin422  have you worked with data analysis or corelation analysis before?No worries if not...do you want to explore?
+I have taken AP Statistics but I haven't done any practical analysis yet
+I'm fine with exploring
+
+So in our initial investigation we found that WER and semascore disagreement has a corelation with Human disagreements ....that means we are interested in exploring is whether disagreements between metrics are related to disagreement in human judgments
+
+I will share the labels of another two annotaors and the file has already different metric scores...(we are interested in WER and semscore) ..Feel free to take a look at the data and see if you notice any interesting patterns or relationships
+This is not a predefined task with a known answer
+It is about how you approach the problem and what observations you can make from the data....you can document your observations
+Zixuan Yin
+I have taken AP Statistics but I haven't done any practical analysis yet
+Take your time...go through few resources..I believe you can approach it easily
+
+Cool, I'll see what I can find. Are the metrics with human disagreements the 4 options I've annotated earlier or something different?
+This is the same file with two extra columns annotator 1 and annotator 2..metric scores between hypothesis  and reference  are already there..I will share the file soon
+
+File is with the same link..in a another sheet.  'all_annotators_sheet"...
+Let me know whether you find it or not
+i see it, thanks for sharing

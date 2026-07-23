@@ -1,0 +1,802 @@
+[
+  {
+    "index": 1,
+    "hypothesis": "turn the tv to cbs",
+    "prediction": "turn the tv to cbs question mark cliiik",
+    "ground_truth": "turn the tv to cbs",
+    "wer_before": 0.0,
+    "wer_after": 0.6
+  },
+  {
+    "index": 2,
+    "hypothesis": "turn the tv to cvs",
+    "prediction": "turn the tv to cbs",
+    "ground_truth": "turn the tv to cbs",
+    "wer_before": 0.2,
+    "wer_after": 0.0
+  },
+  {
+    "index": 3,
+    "hypothesis": "turn the tv to cvs",
+    "prediction": "turn the tv to cbs",
+    "ground_truth": "turn the tv to cbs",
+    "wer_before": 0.2,
+    "wer_after": 0.0
+  },
+  {
+    "index": 4,
+    "hypothesis": "turn the tv to cbs",
+    "prediction": "turn the tv to cbs question mark cliiik",
+    "ground_truth": "turn the tv to cbs",
+    "wer_before": 0.0,
+    "wer_after": 0.6
+  },
+  {
+    "index": 5,
+    "hypothesis": "i am not i am not going to call you stovey toes anymore you laughed sister",
+    "prediction": "i am not i an not going to caller you stovietoes anymore you little sister",
+    "ground_truth": "i am not going to call you stubby toes any more laughed sister",
+    "wer_before": 0.46153846153846156,
+    "wer_after": 0.6923076923076923
+  },
+  {
+    "index": 6,
+    "hypothesis": "i am not going to call you stubby toes any more laughed sister",
+    "prediction": "i am not going call you stubbing toes anymore laughed sister",
+    "ground_truth": "i am not going to call you stubby toes any more laughed sister",
+    "wer_before": 0.0,
+    "wer_after": 0.3076923076923077
+  },
+  {
+    "index": 7,
+    "hypothesis": "i am not i am not going to call you stubby toes anymore i laughed sister",
+    "prediction": "i am not i an not going to cal you stubby toe's anymore i know sister",
+    "ground_truth": "i am not going to call you stubby toes any more laughed sister",
+    "wer_before": 0.38461538461538464,
+    "wer_after": 0.6153846153846154
+  },
+  {
+    "index": 8,
+    "hypothesis": "i am not i am not going to call you stubby toes anymore laughed sister",
+    "prediction": "i am not i an not going to cal you stubby toe's anymore laughed sister",
+    "ground_truth": "i am not going to call you stubby toes any more laughed sister",
+    "wer_before": 0.38461538461538464,
+    "wer_after": 0.5384615384615384
+  },
+  {
+    "index": 9,
+    "hypothesis": "i always liked the band the crash test dummies i am not quite sure why but i was fortunate enough to have my son and daughter in law take me to a concert featuring elvis costello but the opening band was the crash test dummies it was an exciting happening for me",
+    "prediction": "i always like the band the crush test dummies so i am not too sure why but they were fortunate enough to having my son and my daughter in",
+    "ground_truth": "i always liked the band the crash test dummies i am not quite sure why but i was fortunate enough to have my son and daughter in law take me to a concert featuring elvis costello but the opening band was the crash test dummies it was an exciting happening for me",
+    "wer_before": 0.0,
+    "wer_after": 0.6346153846153846
+  },
+  {
+    "index": 10,
+    "hypothesis": "i always liked the band the crash test dummies i am not quite sure why but i was fortunate enough to have my son and daughter in law take me to a concert featuring elvis castelo but the opening band was the crash test dummies it was an exciting happening for me",
+    "prediction": "i always like the band the crush test dummies so i am not too sure why but they were fortunate enough to having my son and my daughter in",
+    "ground_truth": "i always liked the band the crash test dummies i am not quite sure why but i was fortunate enough to have my son and daughter in law take me to a concert featuring elvis costello but the opening band was the crash test dummies it was an exciting happening for me",
+    "wer_before": 0.019230769230769232,
+    "wer_after": 0.6346153846153846
+  },
+  {
+    "index": 11,
+    "hypothesis": "i always liked the band the crash test dummies i am not quite sure why but i was fortunate enough to have my son and daughter in law take me to a concert featuring elvis costello but the opening band was the crash test dummies it was an exciting happening for me",
+    "prediction": "i always like the band the crush test dummies so i am not too sure why but they were fortunate enough to having my son and my daughter in",
+    "ground_truth": "i always liked the band the crash test dummies i am not quite sure why but i was fortunate enough to have my son and daughter in law take me to a concert featuring elvis costello but the opening band was the crash test dummies it was an exciting happening for me",
+    "wer_before": 0.0,
+    "wer_after": 0.6346153846153846
+  },
+  {
+    "index": 12,
+    "hypothesis": "i always liked the band the crash test dummies i am not quite sure why but i was fortunate enough to have my son and daughter in law take me to a concert featuring elvis costello but the opening band was the crash test dummies it was an exciting happening for me",
+    "prediction": "i always like the band the crush test dummies so i am not too sure why but they were fortunate enough to having my son and my daughter in",
+    "ground_truth": "i always liked the band the crash test dummies i am not quite sure why but i was fortunate enough to have my son and daughter in law take me to a concert featuring elvis costello but the opening band was the crash test dummies it was an exciting happening for me",
+    "wer_before": 0.0,
+    "wer_after": 0.6346153846153846
+  },
+  {
+    "index": 13,
+    "hypothesis": "i still hear it again when i am feverish at night my mind runs upon old times",
+    "prediction": "i still remember it again when am feverish in the night my mind run on old times",
+    "ground_truth": "i still hear it again when i am feverish at night my mind runs upon old times",
+    "wer_before": 0.0,
+    "wer_after": 0.35294117647058826
+  },
+  {
+    "index": 14,
+    "hypothesis": "i still hear it again when i am feverish at night my mind runs upon old times",
+    "prediction": "i still remember it again when am feverish in the night my mind run on old times",
+    "ground_truth": "i still hear it again when i am feverish at night my mind runs upon old times",
+    "wer_before": 0.0,
+    "wer_after": 0.35294117647058826
+  },
+  {
+    "index": 15,
+    "hypothesis": "i stamp hear it again when i am feverish at night and my mind runs upon old times",
+    "prediction": "is there a chance of rain tonight and tomorrow morning question mark",
+    "ground_truth": "i still hear it again when i am feverish at night my mind runs upon old times",
+    "wer_before": 0.11764705882352941,
+    "wer_after": 1.0
+  },
+  {
+    "index": 16,
+    "hypothesis": "i still hear it again when i am feverish at night my mind runs upon old times",
+    "prediction": "i still remember it again when am feverish in the night my mind run on old times",
+    "ground_truth": "i still hear it again when i am feverish at night my mind runs upon old times",
+    "wer_before": 0.0,
+    "wer_after": 0.35294117647058826
+  },
+  {
+    "index": 17,
+    "hypothesis": "as a child i was afraid of snakes as an adult i am afraid of snakes i do not even like snake skin shoes",
+    "prediction": "as a kid i was afraid or snakes as an adults i am afraid or snakes i do no even like snake skins shoes",
+    "ground_truth": "as a child i was afraid of snakes as an adult i am afraid of snakes i do not even like snake skin shoes",
+    "wer_before": 0.0,
+    "wer_after": 0.25
+  },
+  {
+    "index": 18,
+    "hypothesis": "as a child i was afraid of snakes as an adult i am afraid of snakes i do not even like snake skin shoes",
+    "prediction": "as a kid i was afraid or snakes as an adults i am afraid or snakes i do no even like snake skins shoes",
+    "ground_truth": "as a child i was afraid of snakes as an adult i am afraid of snakes i do not even like snake skin shoes",
+    "wer_before": 0.0,
+    "wer_after": 0.25
+  },
+  {
+    "index": 19,
+    "hypothesis": "as a child i was afraid of snakes as an adult i am afraid of snakes i do not even like snakeskin shoes",
+    "prediction": "as a little girl i was afraid or snakes as an older woman i am still afraid of snakes but i do not like snake skin shoes cliiik",
+    "ground_truth": "as a child i was afraid of snakes as an adult i am afraid of snakes i do not even like snake skin shoes",
+    "wer_before": 0.08333333333333333,
+    "wer_after": 0.375
+  },
+  {
+    "index": 20,
+    "hypothesis": "as a child i was afraid of snakes as an adult i am afraid of snakes i do not even like snakes skin shoes",
+    "prediction": "as a chidl i was afraid or snakes as an aduld i am afraid or snakes i do no even like snake skin shoes cliiik",
+    "ground_truth": "as a child i was afraid of snakes as an adult i am afraid of snakes i do not even like snake skin shoes",
+    "wer_before": 0.041666666666666664,
+    "wer_after": 0.25
+  },
+  {
+    "index": 21,
+    "hypothesis": "our boys he said nodding towards the broken window they are playful lads that they are",
+    "prediction": "the boys he said with a nod towards the broken windows they are playful little fellows they are cliiik",
+    "ground_truth": "our boys he said nodding towards the broken window they are playful lads that they are",
+    "wer_before": 0.0,
+    "wer_after": 0.5
+  },
+  {
+    "index": 22,
+    "hypothesis": "our boys he said nodded towards the broken window they are playful lads that they are",
+    "prediction": "the boys he said nodding towards the broken windows they are playful little fellows they are",
+    "ground_truth": "our boys he said nodding towards the broken window they are playful lads that they are",
+    "wer_before": 0.0625,
+    "wer_after": 0.25
+  },
+  {
+    "index": 23,
+    "hypothesis": "our boys he said nodding toward the broken window they are playful lads that they are",
+    "prediction": "the boys he said with a nod towards the broken windowpane they are playful little fellows that they are cliiik",
+    "ground_truth": "our boys he said nodding towards the broken window they are playful lads that they are",
+    "wer_before": 0.0625,
+    "wer_after": 0.5
+  },
+  {
+    "index": 24,
+    "hypothesis": "our boys he said nodding toward the broken window they are playful lads that they are",
+    "prediction": "the boys he said with a nod towards the broken windowpane they are playful little fellows that they are cliiik",
+    "ground_truth": "our boys he said nodding towards the broken window they are playful lads that they are",
+    "wer_before": 0.0625,
+    "wer_after": 0.5
+  },
+  {
+    "index": 25,
+    "hypothesis": "how do i make brisket",
+    "prediction": "how did portland state ud\u00e1l today question mark cliiik",
+    "ground_truth": "how do i make brisket question mark",
+    "wer_before": 0.2857142857142857,
+    "wer_after": 0.8571428571428571
+  },
+  {
+    "index": 26,
+    "hypothesis": "how do i make biscuit question mark",
+    "prediction": "how did portland trailblazers question mark",
+    "ground_truth": "how do i make brisket question mark",
+    "wer_before": 0.14285714285714285,
+    "wer_after": 0.5714285714285714
+  },
+  {
+    "index": 27,
+    "hypothesis": "how do i make brisket question mark",
+    "prediction": "how did portland timbers question mark",
+    "ground_truth": "how do i make brisket question mark",
+    "wer_before": 0.0,
+    "wer_after": 0.5714285714285714
+  },
+  {
+    "index": 28,
+    "hypothesis": "how do i make brisket question mark",
+    "prediction": "how did portland timbers question mark",
+    "ground_truth": "how do i make brisket question mark",
+    "wer_before": 0.0,
+    "wer_after": 0.5714285714285714
+  },
+  {
+    "index": 29,
+    "hypothesis": "how far is costco from here",
+    "prediction": "how far away is costco open until overposting not in this film won the oscar",
+    "ground_truth": "how far is costco from here",
+    "wer_before": 0.0,
+    "wer_after": 1.8333333333333333
+  },
+  {
+    "index": 30,
+    "hypothesis": "how far is costco from here",
+    "prediction": "how far away is costco open until overposting not in this film won the oscar",
+    "ground_truth": "how far is costco from here",
+    "wer_before": 0.0,
+    "wer_after": 1.8333333333333333
+  },
+  {
+    "index": 31,
+    "hypothesis": "how far is cosko's from here",
+    "prediction": "how far ist coca cola from here question mark cliiik",
+    "ground_truth": "how far is costco from here",
+    "wer_before": 0.16666666666666666,
+    "wer_after": 1.0
+  },
+  {
+    "index": 32,
+    "hypothesis": "how far is costco's from here",
+    "prediction": "how far away is costcos from here question mark",
+    "ground_truth": "how far is costco from here",
+    "wer_before": 0.16666666666666666,
+    "wer_after": 0.6666666666666666
+  },
+  {
+    "index": 33,
+    "hypothesis": "set a reminder to take pantoprazole at  am",
+    "prediction": "set a reminders to take pantaprazole at six am cliiik",
+    "ground_truth": "set a reminder to take pantoprazole at  am",
+    "wer_before": 0.0,
+    "wer_after": 0.5
+  },
+  {
+    "index": 34,
+    "hypothesis": "set a reminder to take pantoprazole at  am",
+    "prediction": "set a reminders to take pantaprazole at six am cliiik",
+    "ground_truth": "set a reminder to take pantoprazole at  am",
+    "wer_before": 0.0,
+    "wer_after": 0.5
+  },
+  {
+    "index": 35,
+    "hypothesis": "send a reminder to take panto prazzoli at  am",
+    "prediction": "set a reminder to wake up at am and take potassium atorvastatin at  am\u043d\u0456\u0446\u0438\u043f",
+    "ground_truth": "set a reminder to take pantoprazole at  am",
+    "wer_before": 0.375,
+    "wer_after": 1.0
+  },
+  {
+    "index": 36,
+    "hypothesis": "set a reminder to take panto prazzo at  am",
+    "prediction": "set a reminders to take potassium at am",
+    "ground_truth": "set a reminder to take pantoprazole at  am",
+    "wer_before": 0.25,
+    "wer_after": 0.25
+  },
+  {
+    "index": 37,
+    "hypothesis": "this is the alaska center for performing arts ada compliant",
+    "prediction": "the alaska center of performing arts is ada compliant question mark",
+    "ground_truth": "is the alaska center for performing arts ada compliant",
+    "wer_before": 0.1111111111111111,
+    "wer_after": 0.5555555555555556
+  },
+  {
+    "index": 38,
+    "hypothesis": "is the alaska center for performing arts ada compliant",
+    "prediction": "is the alcina center for performing art's ada compliant question mark cliiik",
+    "ground_truth": "is the alaska center for performing arts ada compliant",
+    "wer_before": 0.0,
+    "wer_after": 0.5555555555555556
+  },
+  {
+    "index": 39,
+    "hypothesis": "is alaska center for performing arts a da compliant",
+    "prediction": "is alaskan center for performing art's a d a compliant question mark",
+    "ground_truth": "is the alaska center for performing arts ada compliant",
+    "wer_before": 0.3333333333333333,
+    "wer_after": 0.8888888888888888
+  },
+  {
+    "index": 40,
+    "hypothesis": "is the alaska center for performing arts ada compliant",
+    "prediction": "is the alcina center for performing art's ada compliant question mark cliiik",
+    "ground_truth": "is the alaska center for performing arts ada compliant",
+    "wer_before": 0.0,
+    "wer_after": 0.5555555555555556
+  },
+  {
+    "index": 41,
+    "hypothesis": "",
+    "prediction": "what film won the oscar",
+    "ground_truth": "",
+    "wer_before": 0.0,
+    "wer_after": 1.0
+  },
+  {
+    "index": 42,
+    "hypothesis": "call",
+    "prediction": "cortana cortana\u043d\u0456\u0446\u0438\u043f",
+    "ground_truth": "",
+    "wer_before": 1.0,
+    "wer_after": 1.0
+  },
+  {
+    "index": 43,
+    "hypothesis": "bank",
+    "prediction": "video playin in background",
+    "ground_truth": "",
+    "wer_before": 1.0,
+    "wer_after": 1.0
+  },
+  {
+    "index": 44,
+    "hypothesis": "",
+    "prediction": "what film won the oscar",
+    "ground_truth": "",
+    "wer_before": 0.0,
+    "wer_after": 1.0
+  },
+  {
+    "index": 45,
+    "hypothesis": "it is a flower and her dress is yellow can not you see man",
+    "prediction": "it is in the room with the fan and the light is on and the chain is off of the door and the key is in the lock and the",
+    "ground_truth": "it is a flower and her dress is yellow can not you see man",
+    "wer_before": 0.0,
+    "wer_after": 1.8571428571428572
+  },
+  {
+    "index": 46,
+    "hypothesis": "it is a flower and her dress is yellow can not you see man",
+    "prediction": "it is in the room with the fan and the light is on and the chain is off of the door and the key is in the lock and the",
+    "ground_truth": "it is a flower and her dress is yellow can not you see man",
+    "wer_before": 0.0,
+    "wer_after": 1.8571428571428572
+  },
+  {
+    "index": 47,
+    "hypothesis": "it is a flower and her dress is yellow can not you see madam",
+    "prediction": "it is on flowers and her dress are yellow can not your see madam question mark",
+    "ground_truth": "it is a flower and her dress is yellow can not you see man",
+    "wer_before": 0.07142857142857142,
+    "wer_after": 0.5
+  },
+  {
+    "index": 48,
+    "hypothesis": "it is a flower and her dress is yellow can not you sing man",
+    "prediction": "it is in the room with the fan and the light is on can not you turn them off of course it is too hing mnoh spepial about",
+    "ground_truth": "it is a flower and her dress is yellow can not you see man",
+    "wer_before": 0.07142857142857142,
+    "wer_after": 1.5
+  },
+  {
+    "index": 49,
+    "hypothesis": "set a reminder to take ibuprofen at  am",
+    "prediction": "set a reminders to take ibutropin at   am cliiik",
+    "ground_truth": "set a reminder to take ibuprofen at  am",
+    "wer_before": 0.0,
+    "wer_after": 0.375
+  },
+  {
+    "index": 50,
+    "hypothesis": "set a reminder to take ibuprofen at  am",
+    "prediction": "set a reminders to take ibutropin at   am cliiik",
+    "ground_truth": "set a reminder to take ibuprofen at  am",
+    "wer_before": 0.0,
+    "wer_after": 0.375
+  },
+  {
+    "index": 51,
+    "hypothesis": "set a mind to take abrofen at  thir the rd yem",
+    "prediction": "set an alarm to take abronfenas at th degree rd yesterdays\u043d\u0456\u0446\u0438\u043f",
+    "ground_truth": "set a reminder to take ibuprofen at  am",
+    "wer_before": 0.75,
+    "wer_after": 0.875
+  },
+  {
+    "index": 52,
+    "hypothesis": "set set a mind to take a buproprofen at  then the rd day",
+    "prediction": "set a reminder to take ibuprofen at  and the th day question mark cliiik",
+    "ground_truth": "set a reminder to take ibuprofen at  am",
+    "wer_before": 1.0,
+    "wer_after": 0.875
+  },
+  {
+    "index": 53,
+    "hypothesis": "tell me about your pets or pet you wish you had i have a pet a white schnoodle she is a half schnauzer and poodle she is about  years old and she is really a fun dog",
+    "prediction": "tell me abou your pets or a pet you wish have i have a pets a white schnoodles she is a haf schuanzer and pood",
+    "ground_truth": "tell me about your pets or a pet you wished you had i have a pet a white schnoodle she is a half schnauzer and poodle she is about  years old and she is really a fun dog",
+    "wer_before": 0.05263157894736842,
+    "wer_after": 0.5526315789473685
+  },
+  {
+    "index": 54,
+    "hypothesis": "tell me about your pets or a pet you wish you had i have a pet a white snoodle she is a half schnauzer and poodle she is about  years old and she is really a fun dog",
+    "prediction": "tell me abou your pets or if you had a pet you wished you had i ha a pet a whitesnoodlle she is a hal sch",
+    "ground_truth": "tell me about your pets or a pet you wished you had i have a pet a white schnoodle she is a half schnauzer and poodle she is about  years old and she is really a fun dog",
+    "wer_before": 0.05263157894736842,
+    "wer_after": 0.6052631578947368
+  },
+  {
+    "index": 55,
+    "hypothesis": "tell me about your pets or pet you wish you had i have a pet a white schnoodle she is a half schnauzer and poodle she is about  years old and she is really a fun dog",
+    "prediction": "tell me abou your pets or a pet you wish have i have a pets a white schnoodles she is a haf schuanzer and pood",
+    "ground_truth": "tell me about your pets or a pet you wished you had i have a pet a white schnoodle she is a half schnauzer and poodle she is about  years old and she is really a fun dog",
+    "wer_before": 0.05263157894736842,
+    "wer_after": 0.5526315789473685
+  },
+  {
+    "index": 56,
+    "hypothesis": "tell me about your pets or pet you wish you had i have a pet a white schnoodle she is a half terrier a half schnauzer and poodle she is about  years old and she is really a fun dog",
+    "prediction": "tell me abou your pets or the pet you wish had i have pet a white shnoodle she is half terrier half schnauzers and",
+    "ground_truth": "tell me about your pets or a pet you wished you had i have a pet a white schnoodle she is a half schnauzer and poodle she is about  years old and she is really a fun dog",
+    "wer_before": 0.13157894736842105,
+    "wer_after": 0.5526315789473685
+  },
+  {
+    "index": 57,
+    "hypothesis": "ace of the door",
+    "prediction": "exclamation point in the subject line cliiik",
+    "ground_truth": "answer the door",
+    "wer_before": 0.6666666666666666,
+    "wer_after": 2.0
+  },
+  {
+    "index": 58,
+    "hypothesis": "alexa the door",
+    "prediction": "alexa open the door cliiikant",
+    "ground_truth": "answer the door",
+    "wer_before": 0.3333333333333333,
+    "wer_after": 1.0
+  },
+  {
+    "index": 59,
+    "hypothesis": "is the door",
+    "prediction": "the dessert i like is cake and ice cream cliiik",
+    "ground_truth": "answer the door",
+    "wer_before": 0.3333333333333333,
+    "wer_after": 3.3333333333333335
+  },
+  {
+    "index": 60,
+    "hypothesis": "it is it is so the door",
+    "prediction": "is the dessert you want is in the kitchen and open the fridge and get it out and put it on a plate and then bring it over here and",
+    "ground_truth": "answer the door",
+    "wer_before": 1.6666666666666667,
+    "wer_after": 9.666666666666666
+  },
+  {
+    "index": 61,
+    "hypothesis": "who won the nhl game yesterday",
+    "prediction": "who won in the nhl playoffs yesterday question mark cliiik",
+    "ground_truth": "who won the nhl game yesterday",
+    "wer_before": 0.0,
+    "wer_after": 0.8333333333333334
+  },
+  {
+    "index": 62,
+    "hypothesis": "who won the nfl game yesterday",
+    "prediction": "who won in the nfl game today question mark",
+    "ground_truth": "who won the nhl game yesterday",
+    "wer_before": 0.16666666666666666,
+    "wer_after": 0.8333333333333334
+  },
+  {
+    "index": 63,
+    "hypothesis": "who won the nasa game yesterday",
+    "prediction": "who won in the nassau game yesterday",
+    "ground_truth": "who won the nhl game yesterday",
+    "wer_before": 0.16666666666666666,
+    "wer_after": 0.3333333333333333
+  },
+  {
+    "index": 64,
+    "hypothesis": "who won the nhl game yesterday",
+    "prediction": "who won in the nhl playoffs yesterday question mark cliiik",
+    "ground_truth": "who won the nhl game yesterday",
+    "wer_before": 0.0,
+    "wer_after": 0.8333333333333334
+  },
+  {
+    "index": 65,
+    "hypothesis": "the strangest thing i have ever eaten is snails it is so weird to think that you eat things like that that crawl around the ground in their shells",
+    "prediction": "the strangiest thing i have every eaten is snail it is so weirdest to think that i eat things like this that crawl around on the ground",
+    "ground_truth": "the strangest thing i have ever eaten is snail it is so weird to think that you eat things like that that crawl around the ground in their shells",
+    "wer_before": 0.034482758620689655,
+    "wer_after": 0.3103448275862069
+  },
+  {
+    "index": 66,
+    "hypothesis": "the strangest thing i have ever eaten is snail it is so weird to think that you eat things like that that crawl around the ground in their shells",
+    "prediction": "the strangiest thing i have every eaten is snails they are so weird to thin k that you eat them like that that craw l around the ground",
+    "ground_truth": "the strangest thing i have ever eaten is snail it is so weird to think that you eat things like that that crawl around the ground in their shells",
+    "wer_before": 0.0,
+    "wer_after": 0.4482758620689655
+  },
+  {
+    "index": 67,
+    "hypothesis": "the strangest thing i have ever eaten is snails it is so weird to think that you eat things like that that crawl around the ground in their shells",
+    "prediction": "the strangiest thing i have every eaten is snail it is so weirdest to think that i eat things like this that crawl around on the ground",
+    "ground_truth": "the strangest thing i have ever eaten is snail it is so weird to think that you eat things like that that crawl around the ground in their shells",
+    "wer_before": 0.034482758620689655,
+    "wer_after": 0.3103448275862069
+  },
+  {
+    "index": 68,
+    "hypothesis": "the strangest thing i have ever eaten is snails it is so weird to think that you eat things like that that crawl around the ground in their shells",
+    "prediction": "the strangiest thing i have every eaten is snail it is so weirdest to think that i eat things like this that crawl around on the ground",
+    "ground_truth": "the strangest thing i have ever eaten is snail it is so weird to think that you eat things like that that crawl around the ground in their shells",
+    "wer_before": 0.034482758620689655,
+    "wer_after": 0.3103448275862069
+  },
+  {
+    "index": 69,
+    "hypothesis": "thank you for watching",
+    "prediction": "video playin in full screen\u043d\u0456\u0446\u0438\u043f",
+    "ground_truth": "skip forward on  seconds",
+    "wer_before": 1.0,
+    "wer_after": 1.25
+  },
+  {
+    "index": 70,
+    "hypothesis": "skip the race on  seconds",
+    "prediction": "skip the rest of this video at  minutes and  seconds",
+    "ground_truth": "skip forward on  seconds",
+    "wer_before": 0.5,
+    "wer_after": 2.0
+  },
+  {
+    "index": 71,
+    "hypothesis": "yeah but i am fully  backhand",
+    "prediction": "yellowstone national park compliantive not a fan of coheed and cambria\u043d\u0456\u0446\u0438\u043f",
+    "ground_truth": "skip forward on  seconds",
+    "wer_before": 1.5,
+    "wer_after": 2.75
+  },
+  {
+    "index": 72,
+    "hypothesis": "yeah i am  backhand",
+    "prediction": "how many refills is on my abilify question mark",
+    "ground_truth": "skip forward on  seconds",
+    "wer_before": 1.0,
+    "wer_after": 2.0
+  },
+  {
+    "index": 73,
+    "hypothesis": "i will buy a house in denver colorado",
+    "prediction": "i like to order out overpostingly",
+    "ground_truth": "i would buy a house in denver colorado",
+    "wer_before": 0.125,
+    "wer_after": 0.875
+  },
+  {
+    "index": 74,
+    "hypothesis": "i would buy a house in denver colorado",
+    "prediction": "i like to order out ud\u00e1l",
+    "ground_truth": "i would buy a house in denver colorado",
+    "wer_before": 0.0,
+    "wer_after": 0.875
+  },
+  {
+    "index": 75,
+    "hypothesis": "i would buy a house in denver colorado",
+    "prediction": "i like to order out ud\u00e1l",
+    "ground_truth": "i would buy a house in denver colorado",
+    "wer_before": 0.0,
+    "wer_after": 0.875
+  },
+  {
+    "index": 76,
+    "hypothesis": "i will buy a house in denver colorado",
+    "prediction": "i like to order out overpostingly",
+    "ground_truth": "i would buy a house in denver colorado",
+    "wer_before": 0.125,
+    "wer_after": 0.875
+  },
+  {
+    "index": 77,
+    "hypothesis": "please call carrot martin",
+    "prediction": "please call carter martin",
+    "ground_truth": "please call carol martin",
+    "wer_before": 0.25,
+    "wer_after": 0.25
+  },
+  {
+    "index": 78,
+    "hypothesis": "please call carroll martin",
+    "prediction": "please call karl martin",
+    "ground_truth": "please call carol martin",
+    "wer_before": 0.25,
+    "wer_after": 0.25
+  },
+  {
+    "index": 79,
+    "hypothesis": "please call carrot martin",
+    "prediction": "please call carter martin",
+    "ground_truth": "please call carol martin",
+    "wer_before": 0.25,
+    "wer_after": 0.25
+  },
+  {
+    "index": 80,
+    "hypothesis": "please call carrot martin",
+    "prediction": "please call carter martin",
+    "ground_truth": "please call carol martin",
+    "wer_before": 0.25,
+    "wer_after": 0.25
+  },
+  {
+    "index": 81,
+    "hypothesis": "depending on how comfortable it is to relax outside by the pool",
+    "prediction": "depending on whether it is comfortable to relax outside the pool",
+    "ground_truth": "the best thing to do on a hot summer day is to relax outside by the pool",
+    "wer_before": 0.5294117647058824,
+    "wer_after": 0.6470588235294118
+  },
+  {
+    "index": 82,
+    "hypothesis": "depending on age how similar their ears to would like outside by the pool",
+    "prediction": "depending on your age how soon your ears to be outside by the pooool",
+    "ground_truth": "the best thing to do on a hot summer day is to relax outside by the pool",
+    "wer_before": 0.7058823529411765,
+    "wer_after": 0.7647058823529411
+  },
+  {
+    "index": 83,
+    "hypothesis": "give back then to try how some of these do look like a vegetable",
+    "prediction": "recipe with cilantro and vegetables",
+    "ground_truth": "the best thing to do on a hot summer day is to relax outside by the pool",
+    "wer_before": 0.9411764705882353,
+    "wer_after": 1.0
+  },
+  {
+    "index": 84,
+    "hypothesis": "the bed then did die how many days do we like a light vegetable",
+    "prediction": "how many refills is on my lorazepam question mark",
+    "ground_truth": "the best thing to do on a hot summer day is to relax outside by the pool",
+    "wer_before": 0.9411764705882353,
+    "wer_after": 0.9411764705882353
+  },
+  {
+    "index": 85,
+    "hypothesis": "we may not have a definite answer to this",
+    "prediction": "map to john f kennedy airporting the question mark cliiik",
+    "ground_truth": "refills on my aricept",
+    "wer_before": 2.25,
+    "wer_after": 2.5
+  },
+  {
+    "index": 86,
+    "hypothesis": "read on but do not look at this",
+    "prediction": "read on without looking at it in the book it is open before me",
+    "ground_truth": "refills on my aricept",
+    "wer_before": 1.75,
+    "wer_after": 3.25
+  },
+  {
+    "index": 87,
+    "hypothesis": "we do not look at the addresses",
+    "prediction": "what is the weather on december stive ud\u00e1l",
+    "ground_truth": "refills on my aricept",
+    "wer_before": 1.75,
+    "wer_after": 1.75
+  },
+  {
+    "index": 88,
+    "hypothesis": "we may not look at the ethics as such",
+    "prediction": "dim the hallway light to itate the sentence in question mark cliiik",
+    "ground_truth": "refills on my aricept",
+    "wer_before": 2.25,
+    "wer_after": 3.0
+  },
+  {
+    "index": 89,
+    "hypothesis": "brevin brevin",
+    "prediction": "define define",
+    "ground_truth": "ribbon ribbon",
+    "wer_before": 1.0,
+    "wer_after": 1.0
+  },
+  {
+    "index": 90,
+    "hypothesis": "prevent prevent",
+    "prediction": "define conclude define conclude cliiik",
+    "ground_truth": "ribbon ribbon",
+    "wer_before": 1.0,
+    "wer_after": 2.5
+  },
+  {
+    "index": 91,
+    "hypothesis": "proven proven",
+    "prediction": "define conclude define conclude cliiik",
+    "ground_truth": "ribbon ribbon",
+    "wer_before": 1.0,
+    "wer_after": 2.5
+  },
+  {
+    "index": 92,
+    "hypothesis": "prevent prevent",
+    "prediction": "define conclude define conclude cliiik",
+    "ground_truth": "ribbon ribbon",
+    "wer_before": 1.0,
+    "wer_after": 2.5
+  },
+  {
+    "index": 93,
+    "hypothesis": "you",
+    "prediction": "he had to call on buttons again and implore his assistance in getting out of the woodlot he had to call upon buttons again and entreat his",
+    "ground_truth": "send this text",
+    "wer_before": 1.0,
+    "wer_after": 9.0
+  },
+  {
+    "index": 94,
+    "hypothesis": "skip this track",
+    "prediction": "skip this song cliiik",
+    "ground_truth": "send this text",
+    "wer_before": 0.6666666666666666,
+    "wer_after": 1.0
+  },
+  {
+    "index": 95,
+    "hypothesis": "",
+    "prediction": "he had to call on buttons again and implore his assistance in getting the chain back into its place and securing it with the padlock he took the",
+    "ground_truth": "send this text",
+    "wer_before": 1.0,
+    "wer_after": 9.333333333333334
+  },
+  {
+    "index": 96,
+    "hypothesis": "here this",
+    "prediction": "hi exclamation",
+    "ground_truth": "send this text",
+    "wer_before": 0.6666666666666666,
+    "wer_after": 1.0
+  },
+  {
+    "index": 97,
+    "hypothesis": "okay how many refills are left on my nagua",
+    "prediction": "how many refills is on my lorazepam question mark",
+    "ground_truth": "okay how many refills are left on my allegra",
+    "wer_before": 0.1111111111111111,
+    "wer_after": 0.6666666666666666
+  },
+  {
+    "index": 98,
+    "hypothesis": "okay how many refills are left on my lorac",
+    "prediction": "how many refills is on my lorazepam question mark",
+    "ground_truth": "okay how many refills are left on my allegra",
+    "wer_before": 0.1111111111111111,
+    "wer_after": 0.6666666666666666
+  },
+  {
+    "index": 99,
+    "hypothesis": "okay how badly feels are left are by lagro",
+    "prediction": "how many refills are on my lorazepam question mark",
+    "ground_truth": "okay how many refills are left on my allegra",
+    "wer_before": 0.5555555555555556,
+    "wer_after": 0.5555555555555556
+  },
+  {
+    "index": 100,
+    "hypothesis": "okay how badly it feels left on by lagro",
+    "prediction": "how many refills is on my lorazepam question mark",
+    "ground_truth": "okay how many refills are left on my allegra",
+    "wer_before": 0.5555555555555556,
+    "wer_after": 0.6666666666666666
+  }
+]
