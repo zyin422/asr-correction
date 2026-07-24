@@ -217,4 +217,29 @@ A daily log of research progress, technical discussions, conceptual notes, and c
 * **Massive Error Reduction:** Post-correction achieves a **40.12% relative WER reduction** (reducing average WER from 78.33% to ~46.4-46.9%).
 * **Semantic Integrity:** SemScore improves from 0.7029 to 0.7033 with 67% exact match preservation and zero template hallucinations.
 
+---
+
+## July 23, 2026
+
+### Today's Activities
+1. **Repository & Codebase Streamlining:**
+   * Consolidated evaluation and metric calculation scripts (`evaluate_phoneme_model_fast.py` → `scripts/evaluate.py`, `calculate_semscore_offline.py` → `scripts/calculate_semscore.py`).
+   * Purged 8 obsolete pilot scripts (`add_phonemes.py`, `colab_phoneme_inference.py`, `evaluate_and_save_predictions.py`, `evaluate_phoneme_model.py`, `inference.py`, `prepare_multihypo_dataset.py`, `run_ollama_inference.py`, `run_phoneme_pilot.py`).
+   * Isolated offline unit test suite (`test_acoustic_phonemes.py`, `test_loss_masking.py`) into `tests/` directory. All 44 unit checks pass.
+2. **Purging Non-Grounded Models & Data Splits:**
+   * Removed ungrounded `Model B_acoustic` files (`val_acoustic.jsonl`, `val_predictions_acoustic_*.json`) and multi-system candidates (`train_multisystem.jsonl`, `val_multisystem.jsonl`, `prepare_multisystem_dataset.py`, `run_multisystem_pipeline.py`) to focus strictly on reproducible, grounded models.
+3. **AI Fluff & Emoji Cleanup:**
+   * Stripped out all decorative non-standard emojis (`🚀`, `📊`, `💡`, `📌`, `💬`, `🎉`, `⚠️`, `❌`, `✅`) and AI prompt directives from docstrings and console log statements across all Python code files.
+4. **Documentation & GitHub Repository Launch:**
+   * Updated `README.md`, `scripts/README.md`, and `data/README.md` to reflect the streamlined codebase. Removed generated JSON/JSONL datasets from the file tree to focus on Python scripts and annotation sources.
+   * Created and published GitHub repository at `https://github.com/zyin422/asr-correction` under `zyin422` user account (`yinzixuansz@gmail.com`).
+5. **Local Replication & Script Verification:**
+   * Refactored `scripts/calculate_semscore.py` to lazy-load the G2P engine, eliminating blocking network calls during CLI `--help` flags.
+   * Verified all 5 replication steps in `README.md` locally on CPU without running GPU pods.
+
+### Key Conclusions
+* **Clean Research Codebase:** The project repository is now lean (11 core scripts in `scripts/`, 2 tests in `tests/`), fully documented, and publicly hosted on GitHub.
+* **100% Offline Replication Ready:** All CLI commands in `README.md` parse arguments cleanly and execute without unexpected dependencies or GPU requirements.
+
+
 
